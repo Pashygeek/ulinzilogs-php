@@ -1,0 +1,36 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+$bytes = random_bytes(16);
+$bytes[6] = chr((ord($bytes[6]) & 0x0f) | 0x40);
+$bytes[8] = chr((ord($bytes[8]) & 0x3f) | 0x80);
+$key = vsprintf('%s%s-%s-%s-%s-%s%s%s', str_split(bin2hex($bytes), 4));
+$line = str_repeat('=', 60);
+
+echo <<<TEXT
+
+{$line}
+   UlinziLogs is installed
+{$line}
+
+  YOUR UNIQUE PROJECT KEY:  {$key}
+
+  Save this key, then:
+
+1. Add it to your .env file
+
+   ULINZI_API_KEY={$key}
+
+2. Laravel: nothing else to do. It is already watching.
+
+   Plain PHP: add this to the top of index.php, after the autoloader
+
+   \\UlinziLogs\\Ulinzi::watch();
+
+3. Add the project with the same key at https://ulinzilogs.com
+{$line}
+
+
+TEXT;

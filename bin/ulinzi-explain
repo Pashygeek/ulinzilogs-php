@@ -1,0 +1,23 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+foreach ([$_composer_autoload_path ?? null, __DIR__ . '/../../../autoload.php', __DIR__ . '/../vendor/autoload.php'] as $file) {
+    if ($file !== null && is_file($file)) {
+        require_once $file;
+        break;
+    }
+}
+
+$query = trim(implode(' ', array_slice($argv, 1)));
+if ($query === '') {
+    echo "Usage: vendor/bin/ulinzi-explain 419\n       vendor/bin/ulinzi-explain 'Call to a member function save() on null'\n";
+    exit(2);
+}
+$result = \UlinziLogs\Diagnosis::explain($query);
+if ($result === null) {
+    echo "That one is not in the UlinziLogs knowledge base yet. Send it to us through the dashboard and we will add it.\n";
+    exit(1);
+}
+echo \UlinziLogs\Diagnosis::format($result + ['title' => substr($query, 0, 80)]), "\n";

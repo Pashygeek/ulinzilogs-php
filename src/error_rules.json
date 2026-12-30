@@ -1,0 +1,1922 @@
+{
+  "version": 1,
+  "providers": [
+    [
+      "M-Pesa",
+      "m-?pesa|daraja|safaricom|stk ?push|stkcallback|CheckoutRequestID"
+    ],
+    [
+      "Paystack",
+      "paystack"
+    ],
+    [
+      "Stripe",
+      "stripe|payment_intent"
+    ],
+    [
+      "Flutterwave",
+      "flutterwave|\\brave\\b"
+    ],
+    [
+      "Pesapal",
+      "pesapal"
+    ],
+    [
+      "PayPal",
+      "paypal"
+    ],
+    [
+      "Razorpay",
+      "razorpay"
+    ],
+    [
+      "Adyen",
+      "adyen"
+    ],
+    [
+      "Braintree",
+      "braintree"
+    ],
+    [
+      "Square",
+      "squareup|\\bsquare(?:\\.js|error| api| payment)|/square/"
+    ],
+    [
+      "Checkout.com",
+      "checkout\\.com|\\bcko_|checkout-sdk"
+    ],
+    [
+      "Mollie",
+      "mollie"
+    ],
+    [
+      "Klarna",
+      "klarna"
+    ],
+    [
+      "Authorize.net",
+      "authorize\\.?net"
+    ],
+    [
+      "Worldpay",
+      "worldpay"
+    ],
+    [
+      "2Checkout",
+      "2checkout|\\bverifone"
+    ],
+    [
+      "Paddle",
+      "paddle\\.com|paddle[-_ ]?(?:api|billing|sdk|webhook|error|checkout)|/paddle"
+    ],
+    [
+      "Lemon Squeezy",
+      "lemon ?squeezy"
+    ],
+    [
+      "GoCardless",
+      "gocardless"
+    ],
+    [
+      "Cybersource",
+      "cybersource"
+    ],
+    [
+      "SumUp",
+      "\\bsumup\\b"
+    ],
+    [
+      "Revolut",
+      "revolut"
+    ],
+    [
+      "MTN MoMo",
+      "\\bmtn\\b|momodeveloper|momoapi|\\bmomo\\b|requesttopay|X-Reference-Id"
+    ],
+    [
+      "Airtel Money",
+      "airtel"
+    ],
+    [
+      "Tigo Pesa",
+      "tigo ?pesa|mixx by yas"
+    ],
+    [
+      "Orange Money",
+      "orange ?money"
+    ],
+    [
+      "Wave",
+      "\\bwave\\.com|\\bwave (?:money|checkout)"
+    ],
+    [
+      "EcoCash",
+      "ecocash"
+    ],
+    [
+      "Paynow",
+      "paynow"
+    ],
+    [
+      "DPO",
+      "\\bdpo ?(?:pay|group)|3gdirectpay"
+    ],
+    [
+      "IntaSend",
+      "intasend"
+    ],
+    [
+      "Kopo Kopo",
+      "kopo ?kopo"
+    ],
+    [
+      "JengaHQ",
+      "\\bjenga"
+    ],
+    [
+      "Cellulant",
+      "cellulant|\\btingg\\b"
+    ],
+    [
+      "pawaPay",
+      "pawapay"
+    ],
+    [
+      "Interswitch",
+      "interswitch|quickteller"
+    ],
+    [
+      "Monnify",
+      "monnify"
+    ],
+    [
+      "Remita",
+      "remita"
+    ],
+    [
+      "OPay",
+      "\\bopay\\b"
+    ],
+    [
+      "Selcom",
+      "selcom"
+    ],
+    [
+      "AzamPay",
+      "azampay"
+    ],
+    [
+      "Chapa",
+      "\\bchapa\\b"
+    ],
+    [
+      "telebirr",
+      "telebirr"
+    ],
+    [
+      "CinetPay",
+      "cinetpay"
+    ],
+    [
+      "PayFast",
+      "payfast"
+    ],
+    [
+      "Yoco",
+      "\\byoco\\b"
+    ],
+    [
+      "Ozow",
+      "\\bozow\\b"
+    ],
+    [
+      "Peach Payments",
+      "peach ?payments"
+    ],
+    [
+      "Paymob",
+      "paymob"
+    ],
+    [
+      "Fawry",
+      "fawry"
+    ],
+    [
+      "PayTabs",
+      "paytabs"
+    ],
+    [
+      "Tap Payments",
+      "tap ?payments|tap\\.company"
+    ],
+    [
+      "HyperPay",
+      "hyperpay"
+    ],
+    [
+      "iyzico",
+      "iyzi"
+    ],
+    [
+      "PayU",
+      "\\bpayu\\b"
+    ],
+    [
+      "Paytm",
+      "paytm"
+    ],
+    [
+      "PhonePe",
+      "phonepe"
+    ],
+    [
+      "Cashfree",
+      "cashfree"
+    ],
+    [
+      "CCAvenue",
+      "ccavenue"
+    ],
+    [
+      "Instamojo",
+      "instamojo"
+    ],
+    [
+      "bKash",
+      "bkash"
+    ],
+    [
+      "SSLCommerz",
+      "sslcommerz"
+    ],
+    [
+      "JazzCash",
+      "jazzcash"
+    ],
+    [
+      "Easypaisa",
+      "easypaisa"
+    ],
+    [
+      "PayHere",
+      "payhere"
+    ],
+    [
+      "Khalti",
+      "khalti"
+    ],
+    [
+      "eSewa",
+      "esewa"
+    ],
+    [
+      "Midtrans",
+      "midtrans"
+    ],
+    [
+      "Xendit",
+      "xendit"
+    ],
+    [
+      "PayMongo",
+      "paymongo"
+    ],
+    [
+      "GCash",
+      "gcash"
+    ],
+    [
+      "Omise",
+      "\\bomise\\b"
+    ],
+    [
+      "Billplz",
+      "billplz"
+    ],
+    [
+      "VNPay",
+      "vnpay"
+    ],
+    [
+      "Alipay",
+      "alipay"
+    ],
+    [
+      "WeChat Pay",
+      "wechat ?pay|wxpay"
+    ],
+    [
+      "Mercado Pago",
+      "mercado ?pago"
+    ],
+    [
+      "PagSeguro",
+      "pagseguro|pagbank"
+    ],
+    [
+      "dLocal",
+      "\\bdlocal\\b"
+    ],
+    [
+      "Conekta",
+      "conekta"
+    ],
+    [
+      "Wompi",
+      "wompi"
+    ],
+    [
+      "EBANX",
+      "ebanx"
+    ],
+    [
+      "Coinbase Commerce",
+      "commerce\\.coinbase|coinbase[- ]commerce"
+    ],
+    [
+      "NOWPayments",
+      "nowpayments"
+    ],
+    [
+      "BitPay",
+      "bitpay"
+    ],
+    [
+      "Apple Pay",
+      "apple ?pay"
+    ],
+    [
+      "Google Pay",
+      "google ?pay"
+    ],
+    [
+      "M-Pesa",
+      "\\\"?Result(?:Code\\\"?\\W{0,4}\\d|Desc)"
+    ]
+  ],
+  "rules": [
+    {
+      "id": "drf_serializer_field",
+      "category": "validation",
+      "cause": "Serializer names a field the model does not have",
+      "re": "Field name `([^`]+)` is not valid for model `([^`]+)`(?: in `?([\\w.]+)`?)?",
+      "vars": [
+        "field",
+        "model",
+        "serializer"
+      ],
+      "why": "The serializer lists `{field}` in its fields, but the {model} model has no field, property or method with that name.",
+      "fix": [
+        "Check `{field}` for a typo against the {model} model.",
+        "If you renamed or removed the column, update Meta.fields on the serializer too.",
+        "If it is a computed value, declare it with SerializerMethodField and add get_{field}()."
+      ]
+    },
+    {
+      "id": "drf_serializer_attribute",
+      "category": "validation",
+      "cause": "Serializer field has no matching attribute",
+      "re": "Got (?:AttributeError|KeyError) when attempting to get a value for field `([^`]+)` on serializer `([^`]+)`",
+      "vars": [
+        "field",
+        "serializer"
+      ],
+      "why": "{serializer} tried to read `{field}` from the object it was given and that attribute is not there.",
+      "fix": [
+        "Make sure the object you pass to {serializer} really has `{field}`.",
+        "If you are passing a queryset or a list, add many=True.",
+        "If the attribute has another name, set source=\"real_name\" on the field."
+      ]
+    },
+    {
+      "id": "drf_fields_missing",
+      "category": "validation",
+      "cause": "Declared serializer field left out of Meta.fields",
+      "re": "field '([^']+)' was declared on serializer ([\\w.]+), but has not been included",
+      "vars": [
+        "field",
+        "serializer"
+      ],
+      "why": "`{field}` is declared on {serializer} but it is missing from the fields option.",
+      "fix": [
+        "Add '{field}' to Meta.fields on {serializer}, or delete the declaration if you no longer need it."
+      ]
+    },
+    {
+      "id": "pydantic_response",
+      "category": "validation",
+      "cause": "Response does not match the response model",
+      "re": "ResponseValidationError",
+      "vars": [],
+      "why": "The endpoint returned data that does not fit its response_model, so FastAPI refused to send it. This is usually a missing attribute, a None in a required field, or an ORM object without from_attributes enabled.",
+      "fix": [
+        "Compare what the endpoint returns with the response_model fields.",
+        "Mark fields that can be empty as Optional with a default of None.",
+        "If you return ORM objects, set model_config = ConfigDict(from_attributes=True) on the schema."
+      ]
+    },
+    {
+      "id": "fastapi_missing_field",
+      "category": "validation",
+      "cause": "Required field missing from the request",
+      "re": "\"loc\": ?\\[\"(body|query|path|header)\",? ?\"?([\\w-]*)\"?[^\\]]*\\][^}]*(?:Field required|field required|missing)",
+      "vars": [
+        "location",
+        "field"
+      ],
+      "why": "The caller did not send `{field}` in the {location}, and the endpoint requires it.",
+      "fix": [
+        "Send `{field}` from the client, spelled exactly the way the schema spells it.",
+        "If it is allowed to be empty, make it Optional in the schema.",
+        "For JSON bodies, check that the request sets Content-Type: application/json."
+      ]
+    },
+    {
+      "id": "drf_required_field",
+      "category": "validation",
+      "cause": "Required field missing from the request",
+      "re": "\"([\\w-]+)\": ?\\[\"This field (?:is required|may not be blank|may not be null)",
+      "vars": [
+        "field"
+      ],
+      "why": "The request arrived without a usable value for `{field}`, and the serializer requires it.",
+      "fix": [
+        "Send `{field}` from the client. Check the spelling and camelCase versus snake_case.",
+        "If it should be optional, set required=False, and allow_blank or allow_null where that makes sense."
+      ]
+    },
+    {
+      "id": "laravel_required",
+      "category": "validation",
+      "cause": "A required field was not sent",
+      "re": "\\bThe ([\\w .-]{1,60}?) field is required",
+      "vars": [
+        "field"
+      ],
+      "why": "Laravel's validation expects {field}, and the request did not include it.",
+      "fix": [
+        "Check that the form or request sends {field} with that exact name.",
+        "If it is optional, use nullable or sometimes in the validation rules."
+      ]
+    },
+    {
+      "id": "js_required_field",
+      "category": "validation",
+      "cause": "Required field missing from the request",
+      "re": "(?:must have required property '([^']+)'|\\\\?\"([\\w.]+)\\\\?\" is required|Path `([^`]+)` is required|\\b([A-Za-z_][\\w.]*) is required\\b)",
+      "vars": [
+        "field",
+        "field",
+        "field",
+        "field"
+      ],
+      "why": "The request arrived without `{field}`, and the endpoint requires it.",
+      "fix": [
+        "Send `{field}` from the client. Check the spelling and camelCase versus snake_case.",
+        "If it can be empty, make it optional in the schema.",
+        "In Express, make sure express.json() runs before this route or req.body will be empty."
+      ]
+    },
+    {
+      "id": "duplicate_account",
+      "category": "validation",
+      "cause": "Value already exists",
+      "re": "(?:already (?:exists|registered|taken|in use)|E11000 duplicate key|UniqueViolation|duplicate key value violates unique constraint|UNIQUE constraint failed|Duplicate entry)(?:[^\\n]*?(?:Key \\(|index: |failed: )([\\w.]+))?",
+      "vars": [
+        "field"
+      ],
+      "why": "Something tried to save a value that has to be unique and is already in the database{field_note}.",
+      "fix": [
+        "Check for an existing record before you insert, and return a 409 with a clear message.",
+        "Catch the integrity error, because two requests can pass the check at the same moment.",
+        "Tell the visitor what to do next, for example offer them the login page."
+      ]
+    },
+    {
+      "id": "cors_missing",
+      "category": "cors",
+      "cause": "CORS headers missing",
+      "re": "__cors_missing__ (\\S+)",
+      "vars": [
+        "origin"
+      ],
+      "why": "A page on {origin} called this API and the response had no Access-Control-Allow-Origin header, so the browser threw the response away. The visitor sees \"Failed to fetch\" even though your server answered.",
+      "fix": [
+        "Add {origin} to your allowed origins, with the exact scheme and port and no trailing slash.",
+        "Register the CORS middleware so it wraps everything else, otherwise error responses go out without the headers.",
+        "Express: app.use(cors({ origin: \"{origin}\", credentials: true })). FastAPI: CORSMiddleware with allow_origins. Django: CORS_ALLOWED_ORIGINS from django-cors-headers. Laravel: allowed_origins in config/cors.php."
+      ]
+    },
+    {
+      "id": "cors_origin",
+      "category": "cors",
+      "cause": "Origin is not on the CORS allow list",
+      "re": "__cors_origin__ (\\S+) (\\S+)",
+      "vars": [
+        "origin",
+        "allowed"
+      ],
+      "why": "The request came from {origin} but the API only allows {allowed}. Browsers need an exact match, so the response was discarded.",
+      "fix": [
+        "Add {origin} to the allowed origins.",
+        "http and https, www and no www, and different ports all count as different origins."
+      ]
+    },
+    {
+      "id": "cors_wildcard_credentials",
+      "category": "cors",
+      "cause": "Wildcard origin used with credentials",
+      "re": "__cors_wildcard__ (\\S+)",
+      "vars": [
+        "origin"
+      ],
+      "why": "The API answered with Access-Control-Allow-Origin: * on a request that carries cookies or credentials. Browsers reject that combination.",
+      "fix": [
+        "Replace the wildcard with the exact origin {origin}.",
+        "Keep Access-Control-Allow-Credentials: true if you rely on cookies."
+      ]
+    },
+    {
+      "id": "cors_method",
+      "category": "cors",
+      "cause": "Method not allowed by CORS",
+      "re": "__cors_method__ (\\S+) (\\S+)",
+      "vars": [
+        "origin",
+        "method"
+      ],
+      "why": "The browser asked whether {origin} may send a {method} request and the preflight answer did not allow {method}.",
+      "fix": [
+        "Add {method} to the allowed methods in your CORS settings.",
+        "Make sure nothing, such as an auth guard, answers OPTIONS requests before the CORS middleware does."
+      ]
+    },
+    {
+      "id": "cors_header",
+      "category": "cors",
+      "cause": "Request header not allowed by CORS",
+      "re": "__cors_header__ (\\S+) (\\S+)",
+      "vars": [
+        "origin",
+        "header"
+      ],
+      "why": "The browser asked to send the {header} header and the preflight answer did not allow it, so the real request was never sent.",
+      "fix": [
+        "Add {header} to the allowed headers in your CORS settings. Authorization and Content-Type are the usual ones to be missing."
+      ]
+    },
+    {
+      "id": "mpesa_insufficient",
+      "category": "payment",
+      "cause": "M-Pesa: not enough balance",
+      "re": "(?:\"?ResultCode\"?\\D{0,4}1\\b(?!\\d)|balance is insufficient|insufficient (?:for the transaction|m-?pesa|balance))",
+      "vars": [],
+      "provider": "M-Pesa",
+      "why": "M-Pesa declined the payment because the customer did not have enough money in their account, or in Fuliza, to cover the amount and the fee.",
+      "fix": [
+        "This one is not a bug in your code. Show the customer a clear message and a retry button.",
+        "Do not mark the order as failed for good, because many customers top up and try again within minutes."
+      ],
+      "strict": true
+    },
+    {
+      "id": "mpesa_cancelled",
+      "category": "payment",
+      "cause": "M-Pesa: customer cancelled the prompt",
+      "re": "(?:\\b1032\\b|request cancell?ed by (?:the )?user)",
+      "vars": [],
+      "provider": "M-Pesa",
+      "why": "The STK prompt reached the phone and the customer cancelled it, or let it close without entering a PIN.",
+      "fix": [
+        "Offer a button that sends the prompt again.",
+        "Show the amount and the business name before you send the prompt so it is not a surprise."
+      ],
+      "strict": true
+    },
+    {
+      "id": "mpesa_timeout",
+      "category": "payment",
+      "cause": "M-Pesa: phone could not be reached",
+      "re": "(?:\\b1037\\b|DS timeout|user cannot be reached)",
+      "vars": [],
+      "provider": "M-Pesa",
+      "why": "Safaricom sent the STK prompt but the phone never answered. It was off, out of coverage, or has an old SIM that does not support the prompt.",
+      "fix": [
+        "Ask the customer to unlock the phone, then send the prompt again.",
+        "Offer Paybill or Till as a fallback after two timeouts."
+      ],
+      "strict": true
+    },
+    {
+      "id": "mpesa_pin",
+      "category": "payment",
+      "cause": "M-Pesa: wrong PIN or initiator details",
+      "re": "(?:\\b2001\\b|initiator information is invalid)",
+      "vars": [],
+      "provider": "M-Pesa",
+      "why": "M-Pesa rejected the credentials. On an STK push that means the customer typed the wrong PIN. On B2C or reversals it means your initiator name or security credential is wrong.",
+      "fix": [
+        "STK push: ask the customer to try again.",
+        "B2C or reversal: generate the security credential again with the right certificate, since sandbox and production use different ones."
+      ],
+      "strict": true
+    },
+    {
+      "id": "mpesa_locked",
+      "category": "payment",
+      "cause": "M-Pesa: another prompt is still open",
+      "re": "(?:\\b1001\\b|unable to lock subscriber|transaction is already in process)",
+      "vars": [],
+      "provider": "M-Pesa",
+      "why": "The customer already has an M-Pesa session open, so a second prompt could not start.",
+      "fix": [
+        "Wait about a minute before sending another prompt to the same number.",
+        "Disable your Pay button after the first tap so it cannot fire twice."
+      ],
+      "strict": true
+    },
+    {
+      "id": "mpesa_token",
+      "category": "payment",
+      "cause": "M-Pesa: access token rejected",
+      "re": "(?:404\\.001\\.03|400\\.008\\.0[12]|Invalid Access Token|Invalid Authentication passed)",
+      "vars": [],
+      "provider": "M-Pesa",
+      "why": "Daraja refused the access token. Tokens last one hour, and sandbox tokens do not work on the production host.",
+      "fix": [
+        "Request a new token before it expires instead of saving one for good.",
+        "Check that the consumer key and secret belong to the same environment as the URL you call.",
+        "Send it as Authorization: Bearer <token>."
+      ]
+    },
+    {
+      "id": "mpesa_bad_field",
+      "category": "payment",
+      "cause": "M-Pesa: request field is invalid",
+      "re": "(?:400\\.002\\.02[^\\n]*?Invalid ([\\w ]+)|Bad Request - Invalid ([\\w ]+))",
+      "vars": [
+        "field",
+        "field"
+      ],
+      "provider": "M-Pesa",
+      "why": "Daraja rejected the request because {field} is not in the format it expects.",
+      "fix": [
+        "Phone numbers must look like 2547XXXXXXXX, with no plus sign and no leading zero.",
+        "Amount must be a whole number of at least 1.",
+        "CallBackURL must be a public https address. Localhost will not work."
+      ]
+    },
+    {
+      "id": "mpesa_shortcode",
+      "category": "payment",
+      "cause": "M-Pesa: shortcode or passkey is wrong",
+      "re": "(?:500\\.001\\.1001|Merchant does not exist|Wrong credentials)",
+      "vars": [],
+      "provider": "M-Pesa",
+      "why": "Safaricom does not recognise the shortcode, or the password does not match it.",
+      "fix": [
+        "The password is base64(shortcode + passkey + timestamp) and must use the same timestamp you send.",
+        "Check that the shortcode has gone live for STK push.",
+        "For a Till, use CustomerBuyGoodsOnline and put the till number in PartyB."
+      ],
+      "strict": true
+    },
+    {
+      "id": "stripe_mode",
+      "category": "payment",
+      "cause": "Stripe: test and live are mixed up",
+      "re": "similar object exists in (live|test) mode",
+      "vars": [
+        "mode"
+      ],
+      "provider": "Stripe",
+      "why": "The object you asked for lives in {mode} mode, but the key you used belongs to the other one. Stripe keeps the two apart.",
+      "fix": [
+        "Use the key and the object from the same mode.",
+        "IDs saved while you were testing do not exist in live mode. Create those customers, prices and products again."
+      ]
+    },
+    {
+      "id": "stripe_missing",
+      "category": "payment",
+      "cause": "Stripe: it does not know that ID",
+      "re": "No such ([\\w ]{3,40}):",
+      "vars": [
+        "field"
+      ],
+      "provider": "Stripe",
+      "why": "Stripe has no {field} with the ID you sent. It was deleted, or it belongs to another account or to test mode.",
+      "fix": [
+        "Print the ID you send. An empty or old one from your database is the usual reason.",
+        "Check that the key and the ID come from the same Stripe account and mode."
+      ]
+    },
+    {
+      "id": "stripe_idempotency",
+      "category": "payment",
+      "cause": "Stripe: idempotency key used again",
+      "re": "idempotency_key_in_use|idempotency_error|Keys for idempotent requests",
+      "vars": [],
+      "provider": "Stripe",
+      "why": "The same idempotency key was sent for a different request, or twice at the same moment.",
+      "fix": [
+        "Make one key per payment attempt and reuse it only for a retry of exactly that request.",
+        "Disable your Pay button after the first click."
+      ]
+    },
+    {
+      "id": "paypal_login",
+      "category": "payment",
+      "cause": "PayPal: client ID or secret rejected",
+      "re": "invalid_client|Client Authentication failed",
+      "vars": [],
+      "provider": "PayPal",
+      "why": "PayPal did not accept your client ID and secret.",
+      "fix": [
+        "Sandbox credentials only work on api-m.sandbox.paypal.com, and live ones only on api-m.paypal.com.",
+        "Check both variables on the server that raised this, then restart the app."
+      ]
+    },
+    {
+      "id": "paypal_not_approved",
+      "category": "payment",
+      "cause": "PayPal: buyer has not approved the order",
+      "re": "ORDER_NOT_APPROVED|PAYER_ACTION_REQUIRED",
+      "vars": [],
+      "provider": "PayPal",
+      "why": "You tried to take the money before the buyer finished on the PayPal page.",
+      "fix": [
+        "Send the buyer to the approve link that came with the order, and capture only after they return.",
+        "If the buyer closed the window, offer the button again."
+      ]
+    },
+    {
+      "id": "paypal_captured",
+      "category": "payment",
+      "cause": "PayPal: order was already captured",
+      "re": "ORDER_ALREADY_(?:CAPTURED|AUTHORIZED|COMPLETED)",
+      "vars": [],
+      "provider": "PayPal",
+      "why": "This order was already paid, so PayPal refused to take the money again. Often the page was refreshed or a webhook ran as well.",
+      "fix": [
+        "Look the order up and mark it paid instead of showing an error.",
+        "Make sure only one place in your code captures an order."
+      ]
+    },
+    {
+      "id": "paypal_invoice",
+      "category": "payment",
+      "cause": "PayPal: invoice number used twice",
+      "re": "DUPLICATE_INVOICE_ID",
+      "vars": [],
+      "provider": "PayPal",
+      "why": "PayPal has already taken a payment with this invoice_id.",
+      "fix": [
+        "Send a new invoice_id for every attempt.",
+        "Check first whether the earlier attempt was paid."
+      ]
+    },
+    {
+      "id": "paypal_declined",
+      "category": "payment",
+      "cause": "PayPal: buyer's card or bank was refused",
+      "re": "INSTRUMENT_DECLINED",
+      "vars": [],
+      "provider": "PayPal",
+      "why": "The way of paying that the buyer picked was refused. Trying the same one again will usually fail again.",
+      "fix": [
+        "Restart the PayPal window so the buyer can choose another card or bank.",
+        "This one is not a bug in your code."
+      ]
+    },
+    {
+      "id": "paypal_payee",
+      "category": "payment",
+      "cause": "PayPal: your account cannot receive this",
+      "re": "PAYEE_ACCOUNT_(?:RESTRICTED|LOCKED_OR_CLOSED|INVALID)|PAYEE_NOT_ENABLED\\w*",
+      "vars": [],
+      "provider": "PayPal",
+      "why": "The problem is on the receiving side. Your PayPal account is limited, or a feature is not switched on for it.",
+      "fix": [
+        "Sign in to PayPal and look for a notice about your account.",
+        "Check that the payee email or merchant ID is spelled right."
+      ]
+    },
+    {
+      "id": "momo_payer",
+      "category": "payment",
+      "cause": "MTN MoMo: number has no wallet",
+      "re": "PAYER_NOT_FOUND|ACCOUNTHOLDER_NOT_FOUND",
+      "vars": [],
+      "provider": "MTN MoMo",
+      "why": "That phone number is wrong or has no MoMo account.",
+      "fix": [
+        "Send the number with its country code, no plus sign and no spaces.",
+        "Ask MTN whether the number has an active wallet before you request the payment."
+      ]
+    },
+    {
+      "id": "momo_funds",
+      "category": "payment",
+      "cause": "MTN MoMo: not enough balance",
+      "re": "NOT_ENOUGH_FUNDS|PAYER_LIMIT_REACHED",
+      "vars": [],
+      "provider": "MTN MoMo",
+      "why": "The customer does not have enough in their wallet, or has reached their limit.",
+      "fix": [
+        "This one is not a bug in your code. Tell the customer the total with fees and let them try again."
+      ]
+    },
+    {
+      "id": "momo_payee",
+      "category": "payment",
+      "cause": "MTN MoMo: receiver cannot be paid",
+      "re": "PAYEE_NOT_ALLOWED_TO_RECEIVE|PAYEE_NOT_FOUND",
+      "vars": [],
+      "provider": "MTN MoMo",
+      "why": "The wallet you are sending money to is not active or does not exist.",
+      "fix": [
+        "Ask for another MoMo number."
+      ]
+    },
+    {
+      "id": "momo_reference",
+      "category": "payment",
+      "cause": "MTN MoMo: reference ID used twice",
+      "re": "RESOURCE_ALREADY_EXIST|Duplicated reference id",
+      "vars": [],
+      "provider": "MTN MoMo",
+      "why": "The X-Reference-Id was already used for another request.",
+      "fix": [
+        "Create a new UUID for every request.",
+        "If this was a retry, ask for the status of the first one. It may be paid."
+      ]
+    },
+    {
+      "id": "momo_key",
+      "category": "payment",
+      "cause": "MTN MoMo: subscription key rejected",
+      "re": "(?:invalid|missing) subscription key",
+      "vars": [],
+      "provider": "MTN MoMo",
+      "why": "The Ocp-Apim-Subscription-Key header is missing or belongs to another product.",
+      "fix": [
+        "Collections and Disbursements have separate keys. Use the one for the product you call.",
+        "Check that X-Target-Environment matches your key: sandbox, or your country in live."
+      ]
+    },
+    {
+      "id": "pesapal_key",
+      "category": "payment",
+      "cause": "Pesapal: consumer key rejected",
+      "re": "consumer_?key_?(?:unknown|refused|or_secret)\\w*|invalid_consumer_key\\w*",
+      "vars": [],
+      "provider": "Pesapal",
+      "why": "Pesapal did not accept your consumer key and secret.",
+      "fix": [
+        "Demo keys only work on the sandbox address and live keys only on the live one.",
+        "Look for spaces before or after the key in your settings.",
+        "A Pesapal token lasts at most 5 minutes, so ask for a new one before you call."
+      ]
+    },
+    {
+      "id": "adyen_merchant",
+      "category": "payment",
+      "cause": "Adyen: wrong merchant account",
+      "re": "Invalid Merchant Account",
+      "vars": [],
+      "provider": "Adyen",
+      "why": "The merchant account you sent does not exist or your key may not use it.",
+      "fix": [
+        "Send the merchant account, not the company account.",
+        "For a capture or refund, use the same merchant account that took the payment."
+      ]
+    },
+    {
+      "id": "gateway_amount_format",
+      "category": "payment",
+      "cause": "Amount is in the wrong format",
+      "re": "amount must be an? (?:integer|whole number|number)|parameter_invalid_integer|Invalid integer:|Amount is not valid|invalid amount",
+      "vars": [],
+      "strict": true,
+      "why": "{gateway} refused the amount because of how it was written.",
+      "fix": [
+        "Many gateways want the smallest unit, so 10.50 is sent as 1050. Check which one yours expects.",
+        "Round before sending. In code, 10.1 times 100 is not exactly 1010."
+      ]
+    },
+    {
+      "id": "gateway_mode",
+      "category": "payment",
+      "cause": "Test and live are mixed up",
+      "re": "(?:test|sandbox) (?:key|mode|credentials?)[^\\n]{0,60}(?:live|production)|(?:live|production) (?:key|mode|credentials?)[^\\n]{0,60}(?:test|sandbox)",
+      "vars": [],
+      "why": "A key or ID from testing was used against the live system, or the other way round.",
+      "fix": [
+        "Use the key, the address and the IDs from the same side.",
+        "Check the variables on the server that raised this, not on your computer."
+      ]
+    },
+    {
+      "id": "gateway_key",
+      "category": "payment",
+      "cause": "Payment gateway key rejected",
+      "re": "(?:Invalid API Key|\\\"?Invalid key\\\"?|No API key|Expired API Key|Invalid authorization key|api key provided is invalid|BAD_REQUEST_AUTHENTICATION_ERROR|INVALID_API_KEY|Invalid (?:secret|public|merchant|server) key|API key or Auth credentials are incorrect|invalid (?:merchant|client|api) (?:credentials?|secret)|check (?:client|server) or server key|check client or server key)",
+      "vars": [],
+      "why": "{gateway} did not accept your key. It is missing, revoked, or from test mode while you are live.",
+      "fix": [
+        "Check that the secret key variable is set on the server that raised this.",
+        "Use the secret key on your server. A public key is only for the page.",
+        "Restart the app after you change environment variables."
+      ]
+    },
+    {
+      "id": "gateway_funds",
+      "category": "payment",
+      "cause": "Not enough money on the card or account",
+      "re": "insufficient[_ -]?(?:funds?|balance)|(?:not|n.t) (?:have )?enough (?:funds|balance|money)|low[_ ]balance",
+      "vars": [],
+      "why": "{gateway} passed on that the customer did not have enough money for this payment.",
+      "fix": [
+        "This one is not a bug in your code. Tell the customer clearly and let them try again or pay another way.",
+        "If this was a payout or refund, your own balance with the gateway is too low."
+      ]
+    },
+    {
+      "id": "gateway_expired_card",
+      "category": "payment",
+      "cause": "Card has expired",
+      "re": "expired[_ ]card|card[_ ](?:has[_ ])?expired|EXPIRED_PAYMENT_METHOD",
+      "vars": [],
+      "why": "The card is past its date, so the bank refused it.",
+      "fix": [
+        "Ask the customer for another card.",
+        "For renewals, email people before their saved card runs out."
+      ]
+    },
+    {
+      "id": "gateway_card_details",
+      "category": "payment",
+      "cause": "Card details are wrong",
+      "re": "incorrect[_ ](?:cvc|cvv|number|zip)|invalid[_ ](?:cvc|cvv|card(?:[_ ]number)?|expiry(?:[_ ]\\w+)?)|CVV_FAILURE|(?:cvc|cvv|security code) (?:is |was )?(?:incorrect|invalid|wrong)|card number is (?:incorrect|invalid|not valid)",
+      "vars": [],
+      "why": "A number was typed wrong: the card number, the date or the security code.",
+      "fix": [
+        "Show the message next to the field that is wrong and let the customer correct it."
+      ]
+    },
+    {
+      "id": "gateway_fraud",
+      "category": "payment",
+      "cause": "Payment was stopped as suspicious",
+      "re": "fraud(?:ulent)?|suspected|risk[_ ](?:threshold|check|blocked)|high[_ ]risk|COMPLIANCE_VIOLATION",
+      "vars": [],
+      "strict": true,
+      "why": "The fraud check of {gateway} stopped this payment.",
+      "fix": [
+        "Open the payment in the gateway dashboard to see which rule stopped it.",
+        "Do not tell the customer it looked like fraud. Say it did not go through and offer another way to pay."
+      ]
+    },
+    {
+      "id": "gateway_3ds",
+      "category": "payment",
+      "cause": "Customer still has to confirm with the bank",
+      "re": "(?:authentication_required|requires_action|send_otp|send_pin|3d-?s(?:ecure)?[^\\n]{0,40}(?:required|failed|not)|authentication_failed)",
+      "vars": [],
+      "why": "The bank wants the customer to confirm with a code or in their app, and that step was missed or failed.",
+      "fix": [
+        "Handle the pending state and send the customer to the confirmation step.",
+        "For renewals on a saved card, email the customer a link so they can approve it."
+      ]
+    },
+    {
+      "id": "gateway_declined",
+      "category": "payment",
+      "cause": "Bank refused the payment",
+      "re": "(card_declined|do[_ ]not[_ ]honou?r|GENERIC_DECLINE|TRANSACTION_REFUSED|\\\"?resultCode\\\"?\\W{0,4}Refused|payment (?:was )?(?:declined|refused)|Declined|Your card was declined)",
+      "vars": [
+        "code"
+      ],
+      "why": "The customer's bank refused the charge and {gateway} passed the answer on ({code}). Your integration itself is working.",
+      "fix": [
+        "Show the customer a clear message and let them try another card or way to pay.",
+        "Do not retry the same card straight away, because repeated declines can get it blocked."
+      ]
+    },
+    {
+      "id": "gateway_cancelled",
+      "category": "payment",
+      "cause": "Customer cancelled the payment",
+      "re": "(?:payment|transaction|request|checkout|order)[_ ](?:was[_ ])?cancell?ed|cancell?ed by (?:the )?(?:user|customer|payer|buyer)|APPROVAL_REJECTED|user_cancell?ed",
+      "vars": [],
+      "strict": true,
+      "why": "The customer closed the payment or said no before it finished.",
+      "fix": [
+        "This one is not a bug in your code. Keep the order open and offer to try again."
+      ]
+    },
+    {
+      "id": "gateway_expired",
+      "category": "payment",
+      "cause": "Payment was not finished in time",
+      "re": "(?:payment|checkout|order|invoice|session|link|transaction)[_ ](?:has[_ ]|session[_ ])?(?:expired|timed out)",
+      "vars": [],
+      "strict": true,
+      "why": "The customer did not finish before the payment page or prompt ran out.",
+      "fix": [
+        "Create a new payment when they try again, instead of reusing the old link.",
+        "Check with the gateway before you cancel the order, because some payments arrive late."
+      ]
+    },
+    {
+      "id": "gateway_reference",
+      "category": "payment",
+      "cause": "Payment reference used twice",
+      "re": "Duplicate (?:Transaction|merchant|order|payment)?[_ ]?(?:Reference|order|id|tx_?ref)\\w*|(?:reference|order[_ ]id|tx_?ref)[^\\n]{0,30}(?:already (?:exists?|used|been used)|sudah digunakan|must be unique|not unique)|DUPLICATE_ERROR",
+      "vars": [],
+      "why": "{gateway} has already seen this reference, so it refused to start another payment with it.",
+      "fix": [
+        "Generate a new reference for every attempt.",
+        "If this was a retry, verify the first reference before anything else because it may already be paid."
+      ]
+    },
+    {
+      "id": "gateway_already_paid",
+      "category": "payment",
+      "cause": "This was already paid",
+      "re": "(?:charge|payment|order|invoice|transaction)[_ ](?:has[_ ]|is[_ ])?already[_ ](?:been[_ ])?(?:paid|captured|completed|processed)|already been captured|charge_already_captured",
+      "vars": [],
+      "why": "The payment went through before, and your code tried to take it again.",
+      "fix": [
+        "Look the payment up and mark the order paid.",
+        "Webhooks can arrive more than once. Check the order first and do nothing the second time."
+      ]
+    },
+    {
+      "id": "gateway_refund",
+      "category": "payment",
+      "cause": "Refund was refused",
+      "re": "charge_already_refunded|already[_ ](?:been[_ ])?(?:fully[_ ])?refunded|refund[^\\n]{0,60}(?:greater than|exceeds?|more than|not allowed)",
+      "vars": [],
+      "why": "This payment was refunded already, or the refund is more than what is left of it.",
+      "fix": [
+        "Look at the refunds of this payment in the gateway dashboard.",
+        "Save what you have refunded so far and allow only the rest."
+      ]
+    },
+    {
+      "id": "gateway_amount_limit",
+      "category": "payment",
+      "cause": "Amount is too small or too large",
+      "re": "amount_too_(?:small|large)|amount[^\\n]{0,40}(?:less than|below|under|at least|minimum|maximum|exceeds?|higher than|greater than)",
+      "vars": [],
+      "why": "{gateway} does not accept this amount. Every gateway has a smallest and largest payment for each currency.",
+      "fix": [
+        "Check the total before you open the payment, and tell the customer the minimum.",
+        "Make sure you did not send 10 where the gateway expects 1000, its smallest unit."
+      ]
+    },
+    {
+      "id": "gateway_currency",
+      "category": "payment",
+      "cause": "Currency not enabled",
+      "re": "Currency not supported|CURRENCY_NOT_SUPPORTED|(?:currency|merchant)[^\\n]{0,60}(?:not (?:supported|enabled|allowed)|is invalid|unsupported)|(?:unsupported|invalid)[_ ]currency",
+      "vars": [],
+      "why": "Your account with {gateway} cannot charge in the currency you sent.",
+      "fix": [
+        "Switch the currency on in the gateway dashboard, or charge in your account's own currency.",
+        "Use the three-letter code, such as USD or EUR."
+      ]
+    },
+    {
+      "id": "gateway_account",
+      "category": "payment",
+      "cause": "Your gateway account is not ready",
+      "re": "(?:account|merchant|business)[^\\n]{0,40}(?:not (?:been )?(?:activated|active|approved|verified)|inactive|suspended|restricted|disabled|deactivated)|cannot currently make live charges",
+      "vars": [],
+      "strict": true,
+      "why": "{gateway} is not letting your account take payments. It is not verified yet, or it has been limited.",
+      "fix": [
+        "Sign in to the gateway and finish what it asks for.",
+        "Until then, only test payments will work."
+      ]
+    },
+    {
+      "id": "gateway_busy",
+      "category": "payment",
+      "cause": "Too many calls to the gateway",
+      "re": "rate[_ ]?limit(?:ed)?|too many requests|RATE_LIMIT_REACHED",
+      "vars": [],
+      "strict": true,
+      "why": "Your app called {gateway} more often than it allows.",
+      "fix": [
+        "Wait a little longer after each failed try instead of retrying at once.",
+        "Use webhooks instead of asking for the status in a loop."
+      ]
+    },
+    {
+      "id": "webhook_signature",
+      "category": "payment",
+      "cause": "Webhook signature did not match",
+      "re": "(?:No signatures found matching|SignatureVerificationError|(?:invalid|bad|missing) webhook signature|webhook signature (?:is )?(?:invalid|mismatch|verification failed|did not match)|Razorpay Signature Verification Failed)",
+      "vars": [],
+      "why": "The payment webhook arrived but its signature did not match, so your app refused it. The customer may have paid while your app never found out.",
+      "fix": [
+        "Verify the raw request body, before any JSON parser changes it.",
+        "Check that the signing secret belongs to this endpoint, and to test or live.",
+        "Send the event again from the gateway dashboard once this is fixed. If you do not recognise it, refusing was right."
+      ]
+    },
+    {
+      "id": "jwt_expired",
+      "category": "auth",
+      "cause": "Login token has expired",
+      "re": "(?:TokenExpiredError|ExpiredSignatureError|jwt expired|Signature has expired|token (?:has )?expired)",
+      "vars": [],
+      "why": "The visitor's token ran out and the client kept using it.",
+      "fix": [
+        "Catch the 401 on the client, refresh the token once, then repeat the request.",
+        "If tokens expire too soon, check that server clocks are in sync and that the expiry is in the unit you think it is."
+      ]
+    },
+    {
+      "id": "jwt_invalid",
+      "category": "auth",
+      "cause": "Login token could not be verified",
+      "re": "(?:JsonWebTokenError|InvalidSignatureError|invalid signature|jwt malformed|Signature verification failed|InvalidTokenError|secretOrPrivateKey must have a value)",
+      "vars": [],
+      "why": "The token was signed with a different secret or arrived damaged, so nobody holding it can log in.",
+      "fix": [
+        "Check that every server uses the same signing secret, and that it is set at all.",
+        "If you changed the secret, everyone needs to log in again.",
+        "Check that the client sends Bearer <token> and not the word undefined or null."
+      ]
+    },
+    {
+      "id": "csrf",
+      "category": "auth",
+      "cause": "CSRF check failed",
+      "re": "(?:CSRF verification failed|CSRF (?:token|cookie|Failed)[^\\n]*|CSRFError|invalid csrf token|Origin checking failed|TokenMismatchException)",
+      "vars": [],
+      "why": "The form or request arrived without a valid CSRF token, so the framework blocked it.",
+      "fix": [
+        "Send the token in the X-CSRFToken header, or add csrf_token to the form.",
+        "Django behind https: add your site to CSRF_TRUSTED_ORIGINS with the https:// prefix.",
+        "If the frontend is on another domain, check the SameSite and Secure flags on the cookie."
+      ]
+    },
+    {
+      "id": "bcrypt",
+      "category": "auth",
+      "cause": "Password check received an empty value",
+      "re": "(?:data and hash arguments required|Invalid salt|hash could not be identified|UnknownHashError)",
+      "vars": [],
+      "why": "The password check ran without a usable hash. The account has no password stored, or the hash was cut off when it was saved.",
+      "fix": [
+        "Return an \"invalid email or password\" answer when no user is found, before comparing hashes.",
+        "Check that the password column can hold at least 60 characters.",
+        "Accounts made through Google or GitHub may not have a password."
+      ]
+    },
+    {
+      "id": "smtp",
+      "category": "network",
+      "cause": "Email could not be sent",
+      "re": "(?:SMTPAuthenticationError|SMTPException|EAUTH|Invalid login: 535|Username and Password not accepted|SMTPServerDisconnected)",
+      "vars": [],
+      "why": "The app could not log in to the mail server. If this happens during signup, people never receive their verification code.",
+      "fix": [
+        "Check the mail username and password on the server. Gmail needs an app password.",
+        "Send mail in the background so a mail problem cannot break signup."
+      ]
+    },
+    {
+      "id": "db_missing_column",
+      "category": "database",
+      "cause": "Column does not exist",
+      "re": "(?:column \"?([\\w.]+)\"? (?:of relation \"[^\"]+\" )?does not exist|no such column: ([\\w.]+)|Unknown column '([^']+)')",
+      "vars": [
+        "column",
+        "column",
+        "column"
+      ],
+      "why": "The code asks for `{column}`, but the table does not have it. This nearly always means the code was deployed before the migration ran.",
+      "fix": [
+        "Run the pending migrations on this environment.",
+        "If the migration does not exist yet, create it and deploy it ahead of the code that uses it."
+      ]
+    },
+    {
+      "id": "db_missing_table",
+      "category": "database",
+      "cause": "Table does not exist",
+      "re": "(?:relation \"([^\"]+)\" does not exist|no such table: ([\\w.]+)|Table '([^']+)' doesn't exist)",
+      "vars": [
+        "table",
+        "table",
+        "table"
+      ],
+      "why": "The code queries `{table}`, but that table is not in the database this server is connected to.",
+      "fix": [
+        "Run your migrations on this environment.",
+        "Check that DATABASE_URL points at the database you think it does."
+      ]
+    },
+    {
+      "id": "db_not_null",
+      "category": "database",
+      "cause": "Required column was empty",
+      "re": "(?:null value in column \"([^\"]+)\"|NOT NULL constraint failed: ([\\w.]+)|Column '([^']+)' cannot be null)",
+      "vars": [
+        "column",
+        "column",
+        "column"
+      ],
+      "why": "The app tried to save a row with nothing in `{column}`, which the database does not allow.",
+      "fix": [
+        "Find where the row is created and set `{column}`.",
+        "Validate it when the request arrives so the visitor gets a helpful 400 instead of a 500."
+      ]
+    },
+    {
+      "id": "db_foreign_key",
+      "category": "database",
+      "cause": "Linked record does not exist",
+      "re": "(?:violates foreign key constraint \"([^\"]+)\"|FOREIGN KEY constraint failed|a foreign key constraint fails)",
+      "vars": [
+        "constraint"
+      ],
+      "why": "The row points at another record that does not exist, or you tried to delete one that others still depend on.",
+      "fix": [
+        "Check that the related id exists before you save.",
+        "When deleting, decide what should happen to the children: cascade, set null or refuse."
+      ]
+    },
+    {
+      "id": "db_auth",
+      "category": "database",
+      "cause": "Database login refused",
+      "re": "(?:password authentication failed for user \"?([\\w-]+)\"?|Access denied for user '?([\\w-]+)'?)",
+      "vars": [
+        "user",
+        "user"
+      ],
+      "why": "The database is up but it rejected the username or password for {user}.",
+      "fix": [
+        "Check the credentials in DATABASE_URL on this server.",
+        "Characters like @ : / in a password must be URL encoded."
+      ]
+    },
+    {
+      "id": "db_pool",
+      "category": "database",
+      "cause": "Database connections ran out",
+      "re": "(?:QueuePool limit|too many (?:clients|connections)|remaining connection slots|Timeout acquiring a connection)",
+      "vars": [],
+      "why": "Every database connection was busy. Either traffic jumped or some code opens connections and never gives them back.",
+      "fix": [
+        "Close sessions in a finally block or a context manager.",
+        "Keep workers multiplied by pool size under the database limit, or put a pooler such as PgBouncer in front.",
+        "Look for slow queries that hold connections open."
+      ]
+    },
+    {
+      "id": "db_connect",
+      "category": "database",
+      "cause": "Database could not be reached",
+      "re": "(?:could not connect to server|connection to server at [^\\n]* failed|Can't connect to MySQL server|MongoNetworkError|MongooseServerSelectionError|server closed the connection unexpectedly|(?:psycopg|sqlalchemy|pymysql|redis)[^\\n]*(?:connection refused|timed out|timeout expired)|SQLSTATE\\[HY000\\] \\[20\\d\\d\\])",
+      "vars": [],
+      "why": "The app could not open a connection to the database. It is down, sleeping, or blocked by the network.",
+      "fix": [
+        "Check that the database is running and that the host and port are right.",
+        "In Docker, localhost means the container itself. Use the service name.",
+        "On hosted databases, check the IP allow list and turn on pool_pre_ping so dead connections get replaced."
+      ]
+    },
+    {
+      "id": "php_null_call",
+      "category": "runtime",
+      "cause": "Called a method on {value}",
+      "re": "Call to a member function (\\w+)\\(\\) on (\\w+)",
+      "vars": [
+        "name",
+        "value"
+      ],
+      "why": "The code called {name}() on something that turned out to be {value}. Usually a lookup found nothing and nobody checked.",
+      "fix": [
+        "Check what the line before it returns when there is no match.",
+        "In Laravel, use findOrFail() or firstOrFail() so a missing record becomes a 404.",
+        "If empty is normal here, use ?->{name}() instead."
+      ]
+    },
+    {
+      "id": "php_null_property",
+      "category": "runtime",
+      "cause": "Read a property of {value}",
+      "re": "Attempt to read property \"([^\"]+)\" on (\\w+)",
+      "vars": [
+        "attribute",
+        "value"
+      ],
+      "why": "The code read {attribute} from something that was {value}, not an object.",
+      "fix": [
+        "Check the query or relation that should have filled it.",
+        "If it can be missing, use ?->{attribute} with a default."
+      ]
+    },
+    {
+      "id": "php_null_offset",
+      "category": "runtime",
+      "cause": "Used an empty value as an array",
+      "re": "Trying to access array offset on (?:value of type )?(\\w+)",
+      "vars": [
+        "value"
+      ],
+      "why": "The code read a key from something that was {value}, not an array.",
+      "fix": [
+        "Check the value right before this line. An API answer or json_decode() that failed gives null.",
+        "Use ?? to give it a default."
+      ]
+    },
+    {
+      "id": "php_undefined_key",
+      "category": "runtime",
+      "cause": "An array has no key called {key}",
+      "re": "Undefined (?:array key|index|offset):? \"?([\\w.-]+)",
+      "vars": [
+        "key"
+      ],
+      "why": "The code read {key} from an array that does not have it.",
+      "fix": [
+        "Check the spelling, and whether the form or API really sends {key}.",
+        "Use ?? to give it a default, or validate the input first."
+      ]
+    },
+    {
+      "id": "php_undefined_variable",
+      "category": "runtime",
+      "cause": "{name} was never set",
+      "re": "Undefined (?:variable|constant|global variable) \"?(\\$?[\\w\\\\]+)",
+      "vars": [
+        "name"
+      ],
+      "why": "The code used {name} before anything gave it a value.",
+      "fix": [
+        "Check the spelling.",
+        "If it is only set inside an if, set it before the if too.",
+        "In a Blade view, pass it from the controller."
+      ]
+    },
+    {
+      "id": "php_undefined_member",
+      "category": "runtime",
+      "cause": "{name} does not exist",
+      "re": "(?:Call to undefined (?:method|function|relationship)|Undefined property:) \\[?([\\w\\\\:$]+)",
+      "vars": [
+        "name"
+      ],
+      "why": "The code used {name}, and nothing with that name is defined.",
+      "fix": [
+        "Check the spelling and the namespace.",
+        "If it comes from a package or a PHP extension, check that it is installed on this server.",
+        "If it is new, run composer dump-autoload and clear the cached files."
+      ]
+    },
+    {
+      "id": "php_class_missing",
+      "category": "runtime",
+      "cause": "{module} could not be found",
+      "re": "(?:Class|Interface|Trait|Enum|Target class) [\"\\[]?([\\w\\\\]+)[\"\\]]? (?:not found|does not exist)",
+      "vars": [
+        "module"
+      ],
+      "why": "PHP tried to load {module} and no file provides it.",
+      "fix": [
+        "Check the use line at the top of the file and the namespace.",
+        "Run composer install on the server, then composer dump-autoload.",
+        "File names must match class names exactly. Linux cares about capital letters even if your computer does not."
+      ]
+    },
+    {
+      "id": "php_wrong_type",
+      "category": "validation",
+      "cause": "A function got the wrong kind of value",
+      "re": "([\\w\\\\:{}]+)\\(\\): Argument #\\d+ \\((\\$\\w+)\\) must be of type ([^,]+), (\\S+) given",
+      "vars": [
+        "name",
+        "argument",
+        "right",
+        "left"
+      ],
+      "why": "{name}() needs {argument} to be {right}, and it was given {left}.",
+      "fix": [
+        "Check where {argument} comes from. Input from a form is always text or null.",
+        "Convert it before the call, or allow null if empty is fine."
+      ]
+    },
+    {
+      "id": "php_few_arguments",
+      "category": "runtime",
+      "cause": "{name}() was called with too few values",
+      "re": "Too few arguments to function ([\\w\\\\:{}]+)\\(\\)",
+      "vars": [
+        "name"
+      ],
+      "why": "{name}() needs more values than the code gave it.",
+      "fix": [
+        "Compare the call with the function's definition.",
+        "If the function gained a parameter, update every place that calls it or give it a default."
+      ]
+    },
+    {
+      "id": "php_no_driver",
+      "category": "database",
+      "cause": "PHP has no driver for this database",
+      "re": "could not find driver",
+      "vars": [],
+      "why": "The database itself may be fine. PHP is missing the extension that talks to it.",
+      "fix": [
+        "Install the one you use, for example php-mysql, php-pgsql or php-sqlite3.",
+        "Restart PHP-FPM or your web server afterwards.",
+        "Check with php -m that it is listed."
+      ]
+    },
+    {
+      "id": "php_time_limit",
+      "category": "runtime",
+      "cause": "The page took longer than PHP allows",
+      "re": "Maximum execution time of (\\d+) seconds? exceeded",
+      "vars": [
+        "value"
+      ],
+      "why": "PHP stopped the page after {value} seconds.",
+      "fix": [
+        "Look for a loop that never ends or a slow query on this page.",
+        "Move long work, such as emails or reports, to a queue."
+      ]
+    },
+    {
+      "id": "php_open_file",
+      "category": "runtime",
+      "cause": "A file could not be opened",
+      "re": "(?:\\w+\\(([^)\\s]+)\\): )?Failed to open stream: (?:No such file or directory|Permission denied)",
+      "vars": [
+        "file"
+      ],
+      "why": "PHP tried to open {file} and could not.",
+      "fix": [
+        "Check that the path is right on the server, and build it from __DIR__ or base_path().",
+        "Check that the user PHP runs as may read and write it. In Laravel that means storage and bootstrap/cache."
+      ]
+    },
+    {
+      "id": "laravel_app_key",
+      "category": "runtime",
+      "cause": "Laravel has no application key",
+      "re": "No application encryption key has been specified|MissingAppKeyException",
+      "vars": [],
+      "why": "APP_KEY is empty, so Laravel cannot protect sessions and cookies.",
+      "fix": [
+        "Run php artisan key:generate, or set APP_KEY on the server.",
+        "If you cache your settings, run php artisan config:cache again."
+      ]
+    },
+    {
+      "id": "laravel_decrypt",
+      "category": "auth",
+      "cause": "Saved data could not be decrypted",
+      "re": "DecryptException|The payload is invalid|The MAC is invalid",
+      "vars": [],
+      "why": "Laravel could not open something it encrypted earlier. The APP_KEY has probably changed.",
+      "fix": [
+        "Check that every server uses the same APP_KEY.",
+        "If you changed the key on purpose, put the old one in APP_PREVIOUS_KEYS."
+      ]
+    },
+    {
+      "id": "laravel_mass_assignment",
+      "category": "validation",
+      "cause": "{field} may not be filled this way",
+      "re": "Add \\[(\\w+)\\] to (?:the )?fillable property to allow mass assignment on \\[?([\\w\\\\]+)",
+      "vars": [
+        "field",
+        "model"
+      ],
+      "why": "{model} refuses to fill {field} from an array, to stop visitors from setting fields they should not.",
+      "fix": [
+        "If visitors may set {field}, add it to $fillable on {model}.",
+        "If they may not, set it by itself in the code."
+      ]
+    },
+    {
+      "id": "laravel_route",
+      "category": "runtime",
+      "cause": "No route is called {name}",
+      "re": "Route \\[([^\\]]+)\\] not defined",
+      "vars": [
+        "name"
+      ],
+      "why": "The code asked for the address of a route named {name}, and there is none.",
+      "fix": [
+        "Check the name with php artisan route:list.",
+        "If you just added it, run php artisan route:clear."
+      ]
+    },
+    {
+      "id": "laravel_view",
+      "category": "runtime",
+      "cause": "The view {file} does not exist",
+      "re": "View \\[([^\\]]+)\\] not found",
+      "vars": [
+        "file"
+      ],
+      "why": "Laravel looked for {file} in resources/views and did not find it.",
+      "fix": [
+        "Check the folder and the spelling, including capital letters.",
+        "Run php artisan view:clear if the file is there."
+      ]
+    },
+    {
+      "id": "py_import",
+      "category": "runtime",
+      "cause": "Package or module not installed",
+      "re": "(?:No module named '([^']+)'|Cannot find module '([^']+)'|Cannot find package '([^']+)')",
+      "vars": [
+        "module",
+        "module",
+        "module"
+      ],
+      "why": "The code imports `{module}`, and it is not installed or not where the import looks for it.",
+      "fix": [
+        "Install it, then add it to requirements.txt or package.json so the server gets it too.",
+        "If it is your own file, check the path and the letter case. Linux servers are case sensitive."
+      ]
+    },
+    {
+      "id": "none_attribute",
+      "category": "runtime",
+      "cause": "Used a value that was None",
+      "re": "'NoneType' object (?:has no attribute '([^']+)'|is not (subscriptable|iterable|callable))",
+      "vars": [
+        "attribute",
+        "attribute"
+      ],
+      "why": "The code expected an object and got None, then tried to use `{attribute}` on it. A lookup such as .first() or .get() most likely found nothing.",
+      "fix": [
+        "Follow the variable on the line below back to where it was set.",
+        "Handle the empty case there, for example return a 404 when the record is missing."
+      ]
+    },
+    {
+      "id": "py_attribute",
+      "category": "runtime",
+      "cause": "Attribute does not exist",
+      "re": "'([\\w.]+)' object has no attribute '([^']+)'",
+      "vars": [
+        "object",
+        "attribute"
+      ],
+      "why": "The code reads `{attribute}` from a {object}, and {object} has nothing with that name.",
+      "fix": [
+        "Check for a typo or a recent rename.",
+        "Check that the variable holds what you expect. A dict needs [\"{attribute}\"], not .{attribute}."
+      ]
+    },
+    {
+      "id": "js_undefined",
+      "category": "runtime",
+      "cause": "Used a value that was undefined",
+      "re": "Cannot (?:read|set) propert(?:y|ies) (?:of (undefined|null) \\(reading '([^']+)'\\)|'([^']+)' of (undefined|null))",
+      "vars": [
+        "value",
+        "attribute",
+        "attribute",
+        "value"
+      ],
+      "why": "The code read `{attribute}` from something that was {value}. The object had not loaded, was not found, or was never sent.",
+      "fix": [
+        "Follow the variable on the line below back to where it was set.",
+        "If it comes from req.body, make sure express.json() runs before the route.",
+        "Return a 400 or 404 when it is missing instead of carrying on."
+      ]
+    },
+    {
+      "id": "js_not_function",
+      "category": "runtime",
+      "cause": "Called something that is not a function",
+      "re": "([\\w.$]+) is not a function",
+      "vars": [
+        "name"
+      ],
+      "why": "`{name}` was called as a function but it is something else at that point, usually because of a wrong import or a missing await.",
+      "fix": [
+        "Check default versus named imports for `{name}`.",
+        "If it comes from a promise, await it first."
+      ]
+    },
+    {
+      "id": "name_error",
+      "category": "runtime",
+      "cause": "Name is not defined",
+      "re": "(?:name '([^']+)' is not defined|([\\w$]+) is not defined)",
+      "vars": [
+        "name",
+        "name"
+      ],
+      "why": "The code uses `{name}`, but nothing with that name exists there.",
+      "fix": [
+        "Import or define `{name}` before using it.",
+        "Check the spelling."
+      ]
+    },
+    {
+      "id": "key_error",
+      "category": "runtime",
+      "cause": "Key missing from a dictionary",
+      "re": "KeyError:? '?\"?([\\w.-]+)",
+      "vars": [
+        "key"
+      ],
+      "why": "The code looked up `{key}` in a dictionary that does not contain it.",
+      "fix": [
+        "Use .get(\"{key}\") and handle the empty case.",
+        "If `{key}` is an environment variable, set it on the server and restart the app."
+      ]
+    },
+    {
+      "id": "json_decode",
+      "category": "network",
+      "cause": "Expected JSON and got something else",
+      "re": "(?:JSONDecodeError|Expecting value: line 1|Unexpected token .{1,6} (?:in|is not valid) JSON|Unexpected end of JSON input|JSON parse error|JsonException:? Syntax error)",
+      "vars": [],
+      "why": "The code tried to read JSON, but the text was empty or was an HTML error page. Often an upstream API answered with an error and nobody checked its status first.",
+      "fix": [
+        "Check the status code before you parse the body.",
+        "Log the first 200 characters of the raw text to see what really came back.",
+        "If this is an incoming request, check that the client sends a JSON body."
+      ]
+    },
+    {
+      "id": "dns",
+      "category": "network",
+      "cause": "Host name could not be found",
+      "re": "(?:getaddrinfo (?:ENOTFOUND|EAI_AGAIN) ([\\w.-]+)|Name or service not known|Temporary failure in name resolution|nodename nor servname|cURL error 6\\b)",
+      "vars": [
+        "host"
+      ],
+      "why": "Your server tried to call another service and could not find its address{host_note}.",
+      "fix": [
+        "Check the URL for a typo, or for an environment variable that is empty.",
+        "If it works on your laptop only, check DNS and outgoing network rules on the server."
+      ]
+    },
+    {
+      "id": "conn_refused",
+      "category": "network",
+      "cause": "Another service refused the connection",
+      "re": "(?:ECONNREFUSED ?([\\w.:\\[\\]-]*)|Connection refused|Max retries exceeded with url|cURL error 7\\b)",
+      "vars": [
+        "host"
+      ],
+      "why": "Your server tried to reach another service{host_note} and nothing was listening there.",
+      "fix": [
+        "Check that the service is running and that the port is right.",
+        "In Docker or on a host like Railway, localhost will not reach another service. Use its internal name."
+      ]
+    },
+    {
+      "id": "upstream_timeout",
+      "category": "network",
+      "cause": "Another service took too long",
+      "re": "(?:ETIMEDOUT|ESOCKETTIMEDOUT|ReadTimeout|ConnectTimeout|TimeoutError|timeout of \\d+ ?ms exceeded|timed out|cURL error 28)",
+      "vars": [],
+      "why": "Your code waited on something slow, such as an outside API or a heavy query, and gave up.",
+      "fix": [
+        "Find which call was waiting from the location below.",
+        "Set a sensible timeout, retry once, and move slow work to a background job."
+      ]
+    },
+    {
+      "id": "ssl",
+      "category": "network",
+      "cause": "Certificate problem",
+      "re": "(?:CERTIFICATE_VERIFY_FAILED|SSLError|self[- ]signed certificate|unable to verify the first certificate|CERT_HAS_EXPIRED|cURL error 60|SSL certificate problem)",
+      "vars": [],
+      "why": "The secure connection to another service failed because its certificate is expired, self-signed or incomplete.",
+      "fix": [
+        "Renew the certificate, or install the full chain on that service.",
+        "Do not switch verification off in production, because that lets anyone sit in the middle."
+      ]
+    },
+    {
+      "id": "file_missing",
+      "category": "runtime",
+      "cause": "File not found",
+      "re": "(?:No such file or directory: '([^']+)'|ENOENT: no such file or directory, \\w+ '([^']+)'|TemplateDoesNotExist(?:: ([^\\n]+))?|TemplateNotFound(?:: ([^\\n]+))?)",
+      "vars": [
+        "file",
+        "file",
+        "file",
+        "file"
+      ],
+      "why": "The app tried to open {file} and it is not there on this server.",
+      "fix": [
+        "Check that the file is committed and deployed, with the same letter case.",
+        "Build paths from the source file's folder instead of the folder you start the app from."
+      ]
+    },
+    {
+      "id": "recursion",
+      "category": "runtime",
+      "cause": "Function never stops calling itself",
+      "re": "(?:maximum recursion depth exceeded|Maximum call stack size exceeded)",
+      "vars": [],
+      "why": "A function kept calling itself until the language stopped it. Two objects that serialize each other cause this often.",
+      "fix": [
+        "Check that the function has a case where it stops.",
+        "For nested serializers, return an id on one side of the relationship."
+      ]
+    },
+    {
+      "id": "memory",
+      "category": "runtime",
+      "cause": "Server ran out of memory",
+      "re": "(?:MemoryError|heap out of memory|Allocation failed|Allowed memory size of)",
+      "vars": [],
+      "why": "The process used all the memory it was given, usually by loading too many rows or a large file at once.",
+      "fix": [
+        "Page or stream the data instead of loading all of it.",
+        "Check for lists or caches that only ever grow."
+      ]
+    },
+    {
+      "id": "type_mismatch",
+      "category": "validation",
+      "cause": "Two different types were mixed",
+      "re": "(?:unsupported operand type\\(s\\) for ([^:]+): '([^']+)' and '([^']+)'|can only concatenate str)",
+      "vars": [
+        "operator",
+        "left",
+        "right"
+      ],
+      "why": "The code combined values of different types. Form and query values arrive as text, so they need converting before any maths.",
+      "fix": [
+        "Convert the value when it comes in, for example int() or Decimal().",
+        "Check whether one side can be None."
+      ]
+    },
+    {
+      "id": "missing_argument",
+      "category": "runtime",
+      "cause": "Function called with the wrong arguments",
+      "re": "([\\w.]+)\\(\\) (?:missing \\d+ required (?:positional|keyword-only) arguments?: ([^\\n]+)|got an unexpected keyword argument '([^']+)'|takes [^\\n]+ were given)",
+      "vars": [
+        "name",
+        "argument",
+        "argument"
+      ],
+      "why": "{name}() was called with arguments that do not match its definition.",
+      "fix": [
+        "Compare the call with the function signature.",
+        "If this started after an upgrade, check that library's changelog for a renamed argument."
+      ]
+    }
+  ],
+  "status": {
+    "400": {
+      "cause": "Request was rejected as invalid",
+      "why": "The server understood the request but did not accept what was in it. A field is missing, misspelled or in the wrong format.",
+      "fix": [
+        "Compare the request body with what the endpoint expects.",
+        "Check that Content-Type matches what you are sending.",
+        "Return the name of the bad field in the error body, and UlinziLogs will show it here next time."
+      ]
+    },
+    "401": {
+      "cause": "Caller is not logged in",
+      "why": "The request had no valid login attached.",
+      "fix": [
+        "Check that the client sends the Authorization header or the session cookie.",
+        "On cross-site requests, cookies need credentials: \"include\" and SameSite=None; Secure."
+      ]
+    },
+    "402": {
+      "cause": "Payment was not completed",
+      "why": "The payment step ended without a successful charge.",
+      "fix": [
+        "Look up the payment reference in your gateway dashboard for the exact reason.",
+        "Return the gateway's own message in the error body so it shows up here."
+      ]
+    },
+    "403": {
+      "cause": "Caller is not allowed to do this",
+      "why": "The caller is known but does not have permission. CSRF checks and permission classes both answer with a 403.",
+      "fix": [
+        "Check the permission or role on this route.",
+        "If it is a form post, check the CSRF token."
+      ]
+    },
+    "404": {
+      "cause": "Address or record not found",
+      "why": "Your own frontend asked for something this API does not have. The path is wrong, or the record has been deleted.",
+      "fix": [
+        "Compare the path with your routes, including the prefix and the trailing slash.",
+        "If the id comes from saved data, handle the case where the record is gone."
+      ]
+    },
+    "405": {
+      "cause": "Wrong HTTP method",
+      "why": "The path exists but it does not accept this method.",
+      "fix": [
+        "Match the client's method to the route.",
+        "A redirect that adds a trailing slash can turn a POST into a GET, so check the slash."
+      ]
+    },
+    "409": {
+      "cause": "Conflict with existing data",
+      "why": "The change clashes with something already saved, often a duplicate.",
+      "fix": [
+        "Show the visitor what already exists and offer a next step."
+      ]
+    },
+    "413": {
+      "cause": "Upload is too large",
+      "why": "The request body is bigger than the server accepts.",
+      "fix": [
+        "Raise the limit in the framework and in the proxy, for example client_max_body_size in nginx.",
+        "Resize images before uploading."
+      ]
+    },
+    "415": {
+      "cause": "Unsupported content type",
+      "why": "The endpoint does not accept the format it was sent.",
+      "fix": [
+        "Send Content-Type: application/json with JSON.stringify(data).",
+        "For file uploads, let the browser set the header itself."
+      ]
+    },
+    "419": {
+      "cause": "Session expired",
+      "why": "The page was open long enough for its session or CSRF token to run out.",
+      "fix": [
+        "Refresh the token and send the request again."
+      ]
+    },
+    "422": {
+      "cause": "Data failed validation",
+      "why": "The request was readable, but one or more fields did not pass validation.",
+      "fix": [
+        "Compare each field's name and type with the schema.",
+        "Show the field errors beside the form inputs."
+      ]
+    },
+    "429": {
+      "cause": "Too many requests",
+      "why": "A rate limit stopped this request. It may be yours, or an outside API you depend on.",
+      "fix": [
+        "Check whose limit it was.",
+        "Wait and retry with a growing delay, and cache what you can."
+      ]
+    },
+    "500": {
+      "cause": "Unhandled exception",
+      "why": "Something in the code raised an error that nothing caught.",
+      "fix": [
+        "Open the file at the location shown.",
+        "If there is no location, update to the latest UlinziLogs package so the exception itself is captured."
+      ]
+    },
+    "501": {
+      "cause": "Not built yet",
+      "why": "The route exists but the feature behind it does not.",
+      "fix": [
+        "Finish the handler, or hide the button that calls it."
+      ]
+    },
+    "502": {
+      "cause": "Bad answer from another service",
+      "why": "Your server passed the request on and got a broken answer back.",
+      "fix": [
+        "Check whether the service behind this route is up.",
+        "Read its own logs for the same minute."
+      ]
+    },
+    "503": {
+      "cause": "Service unavailable",
+      "why": "The app or something it depends on is down, restarting or overloaded.",
+      "fix": [
+        "Check recent deploys and memory use.",
+        "Check the health of the database and cache."
+      ]
+    },
+    "504": {
+      "cause": "Took too long to answer",
+      "why": "The gateway gave up waiting for your app.",
+      "fix": [
+        "Find the slow query or outside call behind this route.",
+        "Move long work to a background job."
+      ]
+    }
+  }
+}
