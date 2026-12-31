@@ -136,7 +136,7 @@ Bodies over 64 KB are not sent. For uploads we send the name, the type and the f
 Put a small "not a robot" box in your forms. Your site key and the exact lines are in the dashboard, in Manage Projects under Protection, where you also switch it on and list the paths to guard.
 
 ```html
-<script src="https://ulinzilogs-backend-production.up.railway.app/v1/shield.js" async></script>
+<script src="https://api.ulinzilogs.com/v1/shield.js" async></script>
 <div class="ulinzi-check" data-key="your-site-key"></div>
 ```
 

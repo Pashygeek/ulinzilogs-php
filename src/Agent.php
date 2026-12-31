@@ -127,7 +127,7 @@ final class Agent
             if (RobotCheck::guards($this->blocklist->robotPaths(), $request['method'], $request['url'])) {
                 $answer = $this->client->robot(RobotCheck::answers($headers, $request['body']), $request['host']);
                 if (($answer['ok'] ?? true) === false) {
-                    return [(string) ($answer['message'] ?? 'Wait for the robot check to finish, then try again.'), null];
+                    return [(string) ($answer['message'] ?? 'Tick the box that says you are human, then try again.'), null];
                 }
             }
             $unwanted = $guard->refuseEmail($this->client, $request['method'], $request['url'], $request['body']);

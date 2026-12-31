@@ -12,7 +12,7 @@ namespace UlinziLogs;
 final class Client
 {
     public const VERSION = '0.3.0';
-    public const DEFAULT_URL = 'https://ulinzilogs-backend-production.up.railway.app/v1/ingest';
+    public const DEFAULT_URL = 'https://api.ulinzilogs.com/v1/ingest';
 
     private const FAILURES_ALLOWED = 3;
     private const PAUSE_SECONDS = 30;
